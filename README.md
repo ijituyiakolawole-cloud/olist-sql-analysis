@@ -52,6 +52,8 @@ Volume and value differ: bed_bath_table sells the most items (11,115) but ranks 
 
 **7. Who are the top sellers?** The top ten sellers each earned between R$135,000 and R$229,000. Nine of the ten are based in São Paulo state. The second-ranked seller (Bahia) earned R$222,776 from only 358 orders, far fewer than the others, which suggests high-priced items.
 
+![Olist query results](olist-image.png)
+
 ## Recommendations (if these patterns hold)
 
 - Late delivery is the clearest problem in the data. Reducing it would likely improve review scores, so monitor late deliveries by seller and region.
